@@ -2,7 +2,7 @@
 
 [← Problems](../README.md) · [Definitions and documentation](../docs/visualizations.md)
 
-**Research · Algebra, Number theory, Formal verification · Oct 6, 2026**
+**Research · Algebra, Number theory, Formal verification · Oct 6, 2026–Nov 2026**
 
 **Model / AI:** OpenAI (unreleased)
 
@@ -27,4 +27,17 @@ OpenAI's internal frontier model proved and formalized in Lean the main result o
 - [Paper — Paper](https://github.com/openai/math/blob/main/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf)
 - [Lean — Lean formalization note](https://github.com/openai/math/blob/main/lean/docs/008.md)
 - [Code — OpenAI math repository](https://github.com/openai/math)
+
+## Nov 2026 · Independent human reconstructions and explicit inverse maps
+
+**Model / AI:** OpenAI (unreleased)
+
+Mathematicians Thomas Willwacher ('The Deligne–Drinfeld conjecture after OpenAI', October 2026) and Nikita Markarian ('A remark on the AI proof of the Deligne–Drinfeld conjecture', November 2026) independently analyzed, simplified, and supplied explicit geometric and inverse-map expositions of OpenAI's proof of the Deligne–Drinfeld conjecture.
+
+**Reported evidence (result):** verified.
+
+**Source review:** 2026-12-04. Read arXiv abstracts and structural summaries for arXiv:2610.15592 and arXiv:2611.01745.
+
+- [Paper — Willwacher exposition](https://arxiv.org/abs/2610.15592)
+- [Paper — Markarian remark](https://arxiv.org/abs/2611.01745)
 

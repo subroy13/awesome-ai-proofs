@@ -2,7 +2,7 @@
 
 [← Problems](../README.md) · [Definitions and documentation](../docs/visualizations.md)
 
-**Research · Number theory, Formal verification · Oct 6, 2026**
+**Research · Number theory, Formal verification · Oct 2026–Oct 6, 2026**
 
 **Model / AI:** OpenAI (unreleased)
 
@@ -27,4 +27,16 @@ OpenAI's internal frontier model proved and formalized in Lean the main result o
 - [Paper — Paper](https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf)
 - [Lean — Lean formalization note](https://github.com/openai/math/blob/main/lean/docs/003.md)
 - [Code — OpenAI math repository](https://github.com/openai/math)
+
+## Oct 2026 · Improved zero-free half-planes building on OpenAI's framework
+
+**Model / AI:** OpenAI (unreleased)
+
+Baiying Liu ('Improved zero-free half-planes for the quasi-Riemann hypothesis') examined and refined the zero-free half-plane estimates from OpenAI's quasi-Riemann hypothesis manuscript, incorporating Lean formalization components.
+
+**Reported evidence (result):** machine-checked, self-reported.
+
+**Source review:** 2026-12-04. Read arXiv metadata and summary for arXiv:2610.12234.
+
+- [Paper — Paper](https://arxiv.org/abs/2610.12234)
 

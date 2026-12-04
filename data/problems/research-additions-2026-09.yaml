@@ -49,6 +49,32 @@ problems:
     - label: Reporting on the dispute
       url: https://www.washingtonpost.com/technology/2026/09/09/openai-claims-it-solved-elusive-math-problem-with-1-million-prize/
       type: News
+  - title: Autoformalization correspondence critique (Navier–Stokes lost in translation)
+    year: '2026'
+    date: '2026-10-06'
+    models: [Not specified]
+    summary: Alexander Bastounis, Fabian Circelli, and Anders C. Hansen examined OpenAI's Navier–Stokes release and argued via the Solvability Complexity Index hierarchy that a kernel-verified Lean autoformalization does not guarantee semantic correspondence with the accompanying natural-language analytical proof.
+    evidence_scope: audit
+    reported_evidence: [disputed]
+    reviewed_on: '2026-12-04'
+    review_note: Read the arXiv abstract and critique summary for arXiv:2610.08144.
+    links:
+    - label: Paper
+      url: https://arxiv.org/abs/2610.08144
+      type: Paper
+  - title: HumanLean code-claim mismatch audit
+    year: '2026'
+    date: '2026-12'
+    models: [GPT-6 Astra]
+    summary: Yuhao Mao, Chenhao Sun, Yani Zhang, and Martin Vechev (ETH Zurich) audited OpenAI's Navier–Stokes Lean formalization against its manuscript using the HumanLean pipeline and reported 24 numbered results with substantive differences, consisting of 3 statement or mathematical-object discrepancies and 21 proof-argument replacements.
+    evidence_scope: audit
+    reported_evidence: [disputed]
+    reviewed_on: '2026-12-04'
+    review_note: Reviewed published HumanLean audit statistics on OpenAI's Navier–Stokes formalization.
+    links:
+    - label: HumanLean audit project
+      url: https://humanlean.ai
+      type: Context
 
 - id: euler-unforced-finite-time-blowup
   title: Finite-time singularity for smooth three-dimensional Euler flow

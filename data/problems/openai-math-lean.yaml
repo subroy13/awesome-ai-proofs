@@ -2073,15 +2073,14 @@ problems:
       url: https://github.com/openai/math
       type: Code
 - id: matrix-multiplication-nine-fourths
-  title: An Upper Bound of 9/4 for the Matrix Multiplication Exponent
+  title: Asymptotic matrix multiplication exponent and the 9/4 bound
   subjects:
-  - Number theory
+  - Complexity theory
+  - Algebra
   - Formal verification
   category: Research
-  question: Can the mathematical statement in An Upper Bound of 9/4 for the Matrix Multiplication Exponent be proved and verified
-    machine-checked in Lean?
-  caveat: Reported in OpenAI's math repository with a machine-checked Lean formalization of the main theorem. The repository's
-    formal artifacts are self-assessed and have not been independently audited or rebuilt for this catalogue.
+  question: What upper and lower bounds hold for the asymptotic exponent ω of square matrix multiplication, and can ω = 9/4 be established and formalized in Lean?
+  caveat: OpenAI's October and November 2026 repository artifacts and the external LeanMMBound development have not been journal-refereed, and none of the Lean builds were independently recompiled for this catalogue.
   events:
   - title: Lean formalization in OpenAI math repository (Result 107)
     year: '2026'
@@ -2108,6 +2107,44 @@ problems:
     - label: OpenAI math repository
       url: https://github.com/openai/math
       type: Code
+  - title: Machine-checked bound ω < 2.3710449 over every commutative ring
+    year: '2026'
+    date: '2026-10-07'
+    models:
+    - GPT-6 Astra
+    - Claude Fable 5.1
+    - Meta Muse Spark
+    summary: Oliver Proudfoot and Andrew Perrault (LeanMMBound) used frontier AI models to establish and formally verify in Lean 4 an asymptotic matrix multiplication exponent bound ω < 2.3710449 valid over every commutative ring.
+    evidence_scope: formal proof
+    reported_evidence:
+    - machine-checked
+    - self-reported
+    reviewed_on: '2026-12-04'
+    review_note: Reviewed repository and registry summaries for olliepro/LeanMMBound. The Lean 4 build was not rerun locally.
+    links:
+    - label: LeanMMBound repository
+      url: https://github.com/olliepro/LeanMMBound
+      type: Lean
+  - title: Matching lower bound claiming ω = 9/4 over every field (Result 379)
+    year: '2026'
+    date: '2026-11-24'
+    models:
+    - OpenAI (unreleased)
+    source_group: openai-math-2026
+    summary: In Family 379 of openai/math ('The matrix multiplication exponent is nine fourths'), OpenAI's internal frontier model claimed an arithmetic-circuit lower bound matching its 9/4 upper bound to conclude ω = 9/4 over every field, accompanied by partial Lean formalizations in the repository.
+    evidence_scope: result
+    reported_evidence:
+    - machine-checked
+    - self-reported
+    reviewed_on: '2026-12-04'
+    review_note: Reviewed OpenAI math repository history and Family 379 documentation. Neither the tensor-geometry lower bound nor the Lean files were audited locally.
+    links:
+    - label: Paper
+      url: https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf
+      type: Paper
+    - label: Lean formalization note
+      url: https://github.com/openai/math/blob/main/lean/docs/379.md
+      type: Lean
 - id: approximate-counting-of-common-bases-of-two-matroids
   title: Approximate counting of common bases of two matroids
   subjects:
@@ -5456,6 +5493,24 @@ problems:
     - label: OpenAI math repository
       url: https://github.com/openai/math
       type: Code
+  - title: Independent human reconstructions and explicit inverse maps
+    year: '2026'
+    date: '2026-11'
+    models:
+    - OpenAI (unreleased)
+    summary: Mathematicians Thomas Willwacher ('The Deligne–Drinfeld conjecture after OpenAI', October 2026) and Nikita Markarian ('A remark on the AI proof of the Deligne–Drinfeld conjecture', November 2026) independently analyzed, simplified, and supplied explicit geometric and inverse-map expositions of OpenAI's proof of the Deligne–Drinfeld conjecture.
+    evidence_scope: result
+    reported_evidence:
+    - verified
+    reviewed_on: '2026-12-04'
+    review_note: Read arXiv abstracts and structural summaries for arXiv:2610.15592 and arXiv:2611.01745.
+    links:
+    - label: Willwacher exposition
+      url: https://arxiv.org/abs/2610.15592
+      type: Paper
+    - label: Markarian remark
+      url: https://arxiv.org/abs/2611.01745
+      type: Paper
 - id: the-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line
   title: The entropy-rate dimension formula for self-similar measures on the line
   subjects:
@@ -5913,6 +5968,22 @@ problems:
     - label: OpenAI math repository
       url: https://github.com/openai/math
       type: Code
+  - title: Improved zero-free half-planes building on OpenAI's framework
+    year: '2026'
+    date: '2026-10'
+    models:
+    - OpenAI (unreleased)
+    summary: Baiying Liu ('Improved zero-free half-planes for the quasi-Riemann hypothesis') examined and refined the zero-free half-plane estimates from OpenAI's quasi-Riemann hypothesis manuscript, incorporating Lean formalization components.
+    evidence_scope: result
+    reported_evidence:
+    - machine-checked
+    - self-reported
+    reviewed_on: '2026-12-04'
+    review_note: Read arXiv metadata and summary for arXiv:2610.12234.
+    links:
+    - label: Paper
+      url: https://arxiv.org/abs/2610.12234
+      type: Paper
 - id: the-second-kahn-kalai-conjecture
   title: The second Kahn–Kalai conjecture
   subjects:

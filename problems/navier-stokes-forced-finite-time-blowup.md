@@ -2,9 +2,9 @@
 
 [← Problems](../README.md) · [Definitions and documentation](../docs/visualizations.md)
 
-**Research · Partial differential equations, Analysis, Mathematical physics, Formal verification · Sep 8, 2026**
+**Research · Partial differential equations, Analysis, Mathematical physics, Formal verification · Sep 8, 2026–Dec 2026**
 
-**Model / AI:** OpenAI (unreleased), GPT-6 Astra, Codex
+**Model / AI:** OpenAI (unreleased), GPT-6 Astra, Codex, Not specified
 
 ## Question
 
@@ -42,4 +42,28 @@ OpenAI says it began the Millennium-problem run after hearing rumors of concurre
 
 - [Context — OpenAI concurrent-work statement](https://openai.com/index/navier-stokes-solution/)
 - [News — Reporting on the dispute](https://www.washingtonpost.com/technology/2026/09/09/openai-claims-it-solved-elusive-math-problem-with-1-million-prize/)
+
+## Oct 6, 2026 · Autoformalization correspondence critique (Navier–Stokes lost in translation)
+
+**Model / AI:** Not specified
+
+Alexander Bastounis, Fabian Circelli, and Anders C. Hansen examined OpenAI's Navier–Stokes release and argued via the Solvability Complexity Index hierarchy that a kernel-verified Lean autoformalization does not guarantee semantic correspondence with the accompanying natural-language analytical proof.
+
+**Reported evidence (audit):** disputed.
+
+**Source review:** 2026-12-04. Read the arXiv abstract and critique summary for arXiv:2610.08144.
+
+- [Paper — Paper](https://arxiv.org/abs/2610.08144)
+
+## Dec 2026 · HumanLean code-claim mismatch audit
+
+**Model / AI:** GPT-6 Astra
+
+Yuhao Mao, Chenhao Sun, Yani Zhang, and Martin Vechev (ETH Zurich) audited OpenAI's Navier–Stokes Lean formalization against its manuscript using the HumanLean pipeline and reported 24 numbered results with substantive differences, consisting of 3 statement or mathematical-object discrepancies and 21 proof-argument replacements.
+
+**Reported evidence (audit):** disputed.
+
+**Source review:** 2026-12-04. Reviewed published HumanLean audit statistics on OpenAI's Navier–Stokes formalization.
+
+- [Context — HumanLean audit project](https://humanlean.ai)
 
