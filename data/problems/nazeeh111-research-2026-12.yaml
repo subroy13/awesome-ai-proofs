@@ -1,0 +1,127 @@
+contributor: nazeeh111
+problems:
+  - id: k02-a-formal-proof-of-strict-horizon-monotonicity-for-two-i-i-d-
+    title: "A Formal Proof of Strict Horizon Monotonicity for Two i.i.d. Prophet Selections"
+    subjects: [Probability, Optimization, Formal verification]
+    category: Research
+    question: "For two selections in the i.i.d. prophet inequality with a known nonnegative law, the worst-case ratio of the optimal online reward to the expected sum of the two largest of n draws strictly decreases in n, by more than 1/(500n(n−1)) for every n ≥ 2."
+    caveat: "The full statement, including the identification of the value with the infimum over laws, is Lean-verified in Lean 4 with only the standard axioms. Unrefereed preprint."
+    events:
+      - title: "Preprint: A Formal Proof of Strict Horizon Monotonicity for Two i.i.d. Prophet Selections"
+        year: '2026'
+        date: '2026-12-16'
+        models: [OpenAI Codex]
+        summary: "For two selections in the i.i.d. prophet inequality with a known nonnegative law, the worst-case ratio of the optimal online reward to the expected sum of the two largest of n draws strictly decreases in n, by more than 1/(500n(n−1)) for every n ≥ 2. This answers the k = 2 case of Will Ma's horizon-monotonicity question. The full statement is Lean-verified in Lean 4 with only the standard axioms. Unrefereed preprint. Human role: Nazeeh Abdul-Hadi designed the autonomous research framework used, selected the problem, directed the research, set the verification methodology and takes responsibility for the claims; AI systems (OpenAI Codex) contributed substantially to discovery, proof construction, computation and manuscript preparation."
+        evidence_scope: result
+        reported_evidence: [machine-checked, self-reported]
+        reviewed_on: null
+        review_note: Source review pending.
+        links:
+          - label: Preprint (pinned PDF)
+            url: https://github.com/nazeeh111/open-mathematics/blob/81a59f8e7696eb99922a8192f31dbc5bd712c091/problems/22-multi-unit-prophet-inequality/two-choice-kernel/two.pdf
+            type: Paper
+
+  - id: k06-latin-squares-of-small-imbalance
+    title: "Latin Squares of Small Imbalance"
+    subjects: [Combinatorics, Formal verification]
+    category: Research
+    question: "Beyond the attainment through order 52 shown by Xia, Gomes, Selman and Szeider (arXiv:2603.08322, Theorem 6), the lower bound 4n(n−1)/9 on the imbalance of Latin squares of order n ≡ 1 (mod 3) is attained at every eligible order up to 85, and also at order 97."
+    caveat: "The lower bound, the equality criterion and the order-82 and order-97 certificates, together with attainment at every eligible order through 85, are Lean-verified in Lean 4. Unrefereed preprint."
+    events:
+      - title: "Preprint: Latin Squares of Small Imbalance"
+        year: '2026'
+        date: '2026-12-16'
+        models: [OpenAI Codex]
+        summary: "Xia, Gomes, Selman and Szeider (arXiv:2603.08322, Theorem 6) showed attainment of the imbalance bound 4n(n−1)/9 for n ≡ 1 (mod 3) through order 52. With Trlstanc's permutations through 79 and retiredrats' order 85, plus an order-82 certificate, this unrefereed preprint extends attainment to every eligible order up to 85, and to 97. These certificates are Lean-verified. Smallest open order: 88. Attainment at every eligible order up to 52 is due to Xia, Gomes, Selman and Szeider, arXiv:2603.08322, Theorem 6; orders through 79 use Trlstanc's permutations and order 85 uses retiredrats' permutation. Human role: Nazeeh Abdul-Hadi designed the autonomous research framework used, selected the problem, directed the research, set the verification methodology and takes responsibility for the claims; AI systems (OpenAI Codex) contributed substantially to discovery, proof construction, computation and manuscript preparation."
+        evidence_scope: result
+        reported_evidence: [machine-checked, self-reported]
+        reviewed_on: null
+        review_note: Source review pending.
+        links:
+          - label: Preprint (pinned PDF)
+            url: https://github.com/nazeeh111/open-mathematics/blob/9e370f9007efd167b4b3524d967d9963dfd6dd23/problems/30-latin-square-imbalance/imbalance.pdf
+            type: Paper
+
+  - id: k08-superlinear-state-avoidance-in-binary-synchronizing-automata
+    title: "Superlinear State Avoidance in Binary Synchronizing Automata"
+    subjects: [Automata theory, Combinatorics, Formal verification]
+    category: Research
+    question: "A 20,481-state binary synchronizing automaton refutes Conjecture 5 of Kisielewicz, Kowalski and Szykuła (arXiv:1607.04025), which is Conjecture 2 of Szykuła's 2026 survey and says every state of a synchronizing automaton on n states has an avoiding word of length at most 2n−2."
+    caveat: "This refutation is Lean-verified (theorem conjectureFalse), and so is the lower bound of 43,531 letters for the shortest avoiding word of the target state (avoidanceLowerBound). Unrefereed preprint."
+    events:
+      - title: "Preprint: Superlinear State Avoidance in Binary Synchronizing Automata"
+        year: '2026'
+        date: '2026-12-16'
+        models: [OpenAI Codex]
+        summary: "A 20,481-state binary synchronizing automaton refutes Conjecture 5 of Kisielewicz, Kowalski and Szykuła (arXiv:1607.04025): every state of a synchronizing automaton on n states has an avoiding word of length at most 2n−2. The refutation and the lower bound of 43,531 letters for the shortest avoiding word of the target state are Lean-verified. The preprint also gives a written proof, not machine-checked, of an Ω(n log n) family. Human role: Nazeeh Abdul-Hadi designed the autonomous research framework used, selected the problem, directed the research, set the verification methodology and takes responsibility for the claims; AI systems (OpenAI Codex) contributed substantially to discovery, proof construction, computation and manuscript preparation."
+        evidence_scope: result
+        reported_evidence: [machine-checked, self-reported]
+        reviewed_on: null
+        review_note: Source review pending.
+        links:
+          - label: Preprint (pinned PDF)
+            url: https://github.com/nazeeh111/open-mathematics/blob/a74b35411980e7a84a0ff5a30eed9ea5ec312ae7/problems/05-state-avoidance/paper.pdf
+            type: Paper
+
+  - id: k14-an-unbalanced-bipartite-counterexample-to-the-beers-botnan-t
+    title: "An Unbalanced Bipartite Counterexample to the Beers–Botnan Total Persistence Conjecture"
+    subjects: [Algebraic topology, Combinatorics]
+    category: Research
+    question: "An edgewise filtration of the complete graph on twelve vertices through K_{5,7} has total first-homology persistence 520 over every field, while every Section 7 extremal filtration of Beers and Botnan has total 519, which disproves Conjecture 34 of their SoCG paper (Conjecture 2 in arXiv:2502.21294)."
+    caveat: "Lean 4 checks supporting lemmas only: the finite rank computations, while the link to homology is argued in the manuscript, not formalized. Unrefereed preprint."
+    events:
+      - title: "Preprint: An Unbalanced Bipartite Counterexample to the Beers–Botnan Total Persistence Conjecture"
+        year: '2026'
+        date: '2026-12-16'
+        models: [OpenAI Codex]
+        summary: "An edgewise filtration of the complete graph on twelve vertices through K_{5,7} has total first-homology persistence 520 over every field. Every Section 7 extremal filtration of Beers and Botnan has total 519. This disproves Conjecture 34 of their SoCG paper (Conjecture 2 in arXiv:2502.21294). Lean 4 checks supporting lemmas only. Unrefereed preprint. Human role: Nazeeh Abdul-Hadi designed the autonomous research framework used, selected the problem, directed the research, set the verification methodology and takes responsibility for the claims; AI systems (OpenAI Codex) contributed substantially to discovery, proof construction, computation and manuscript preparation."
+        evidence_scope: result
+        reported_evidence: [self-reported]
+        reviewed_on: null
+        review_note: Source review pending.
+        links:
+          - label: Preprint (pinned PDF)
+            url: https://github.com/nazeeh111/open-mathematics/blob/a74b35411980e7a84a0ff5a30eed9ea5ec312ae7/problems/06-extremal-persistence/paper.pdf
+            type: Paper
+
+  - id: k21-a-finite-group-of-exponent-240-with-no-two-generated-subgrou
+    title: "A Finite Group of Exponent 240 with No Two-Generated Subgroup of Exponent 240 (Kourovka 20.49)"
+    subjects: [Group theory]
+    category: Research
+    question: "A finite group of exponent 240 with no two-generated subgroup of exponent 240 gives a negative answer to Problem 20.49 of the Kourovka Notebook, posed by A. Lucchini."
+    caveat: "There is no end-to-end Lean theorem: Lean 4 checks supporting lemmas only, and its deduction theorem is conditional on the power laws. Unrefereed preprint."
+    events:
+      - title: "Preprint: A Finite Group of Exponent 240 with No Two-Generated Subgroup of Exponent 240 (Kourovka 20.49)"
+        year: '2026'
+        date: '2026-12-16'
+        models: [OpenAI Codex]
+        summary: "We construct a finite group of exponent 240 with no two-generated subgroup of exponent 240, which gives a negative answer to Problem 20.49 of the Kourovka Notebook, posed by A. Lucchini. Kernel twists were exhaustively checked by computer (all 3,916 bad images), given the hand-proved cost formula. There is no end-to-end Lean theorem: Lean 4 checks supporting lemmas only. Unrefereed preprint. Human role: Nazeeh Abdul-Hadi designed the autonomous research framework used, selected the problem, directed the research, set the verification methodology and takes responsibility for the claims; AI systems (OpenAI Codex) contributed substantially to discovery, proof construction, computation and manuscript preparation."
+        evidence_scope: result
+        reported_evidence: [self-reported]
+        reviewed_on: null
+        review_note: Source review pending.
+        links:
+          - label: Preprint (pinned PDF)
+            url: https://github.com/nazeeh111/open-mathematics/blob/a74b35411980e7a84a0ff5a30eed9ea5ec312ae7/problems/15-two-generator-exponent/paper.pdf
+            type: Paper
+
+  - id: k29-a-larger-zero-error-code-for-the-seven-cycle
+    title: "A Larger Zero-Error Code for the Seven-Cycle"
+    subjects: [Combinatorics, Information theory]
+    category: Research
+    question: "An explicit independent set of size M in the 700th strong power of the seven-cycle yields Θ(C₇) ≥ M^{1/700} > 3.258840828519472217045278549235."
+    caveat: "The Lean development does not yet discharge all numerical hypotheses. Unrefereed preprint."
+    events:
+      - title: "Preprint: A Larger Zero-Error Code for the Seven-Cycle"
+        year: '2026'
+        date: '2026-12-16'
+        models: [OpenAI Codex]
+        summary: "In an unrefereed preprint, Nazeeh Abdul-Hadi gives an explicit independent set of size M in the 700th strong power of the seven-cycle, which yields Θ(C₇) ≥ M^{1/700} > 3.258840828519472217045278549235. The Lean development does not yet discharge all numerical hypotheses. The Shannon capacity of C₇ remains open, and the construction builds on earlier collaborative work credited in the repository. Human role: Nazeeh Abdul-Hadi designed the autonomous research framework used, selected the problem, directed the research, set the verification methodology and takes responsibility for the claims; AI systems (OpenAI Codex) contributed substantially to discovery, proof construction, computation and manuscript preparation."
+        evidence_scope: result
+        reported_evidence: [self-reported]
+        reviewed_on: null
+        review_note: Source review pending.
+        links:
+          - label: Preprint (pinned PDF)
+            url: https://github.com/nazeeh111/open-mathematics/blob/d71ea4a4d911b7b5bdbae20b9dfc9c2e08e400ff/problems/40-shannon-capacity-c7/paper/main.pdf
+            type: Paper
