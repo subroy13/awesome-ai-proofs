@@ -1,6 +1,6 @@
 contributor: nazeeh111
 problems:
-  - id: k02-a-formal-proof-of-strict-horizon-monotonicity-for-two-i-i-d-
+  - id: k02-a-formal-proof-of-strict-horizon-monotonicity-for-two-i-i-d
     title: "A Formal Proof of Strict Horizon Monotonicity for Two i.i.d. Prophet Selections"
     subjects: [Probability, Optimization, Formal verification]
     category: Research
