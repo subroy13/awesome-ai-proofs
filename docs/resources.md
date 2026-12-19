@@ -35,3 +35,5 @@ Supporting links from the original notes. Availability and performance figures h
 - [DL4TP](https://github.com/zhaoyu-li/DL4TP) - deep learning for theorem proving; [survey paper](https://arxiv.org/abs/2404.09939) (COLM 2024). Paper list stops at May 2025.
 
 - [AI contributions to Erdős problems](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) - community registry of AI results on Erdős problems; frozen 30 June 2026, no longer updated.
+
+- [Papex AI claims](https://papex.org/ai-claims) - AI-assisted claims on open problems as their sources state them, with the checks Papex has recorded for each. Includes Papex Labs' re-runs of published Lean builds, each naming the commit that was run, the axiom result and whether the statement was compared; a re-run is not a review of the mathematics.
