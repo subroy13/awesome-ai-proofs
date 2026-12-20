@@ -368,6 +368,7 @@ The website is available after GitHub Pages is enabled and the deployment workfl
 | [Large cap sets in eight dimensions](problems/cap-sets.md)<br>⚑ verified | Combinatorics | FunSearch | Dec 14, 2023 | [Code](https://github.com/google-deepmind/funsearch) · [Paper](https://www.nature.com/articles/s41586-023-06924-6) | A larger explicit construction gives a lower bound; it does not determine the maximum cap-set size. |
 | [P versus NP: a disputed proof attempt](problems/p-vs-np.md)<br>disputed | Complexity theory | GPT-4 | Sep 2023 | [Paper](https://arxiv.org/abs/2309.05689) · [Paper](https://arxiv.org/abs/2312.02071) · [Paper](https://arxiv.org/abs/2401.01193) | A disputed argument is not an accepted resolution. Keep the original claim, critique and response together. |
 | [Knot signature bounds from hyperbolic geometry](problems/knot-signature-slope.md)<br>⚑ verified | Knot theory, Geometry | DeepMind neural networks | Dec 2021 | [Paper](https://www.nature.com/articles/s41586-021-04086-x) · [Code](https://github.com/google-deepmind/mathematics_conjectures) | Neural networks identified relevant invariants; human mathematicians formulated and proved the theorem. An initial stronger conjecture had counterexamples. No formal proof artifact is listed. |
+| [ReMynd](https://remyndai.com) | Productivity | - | - | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## Competition problems
 
