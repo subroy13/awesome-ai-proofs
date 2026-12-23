@@ -1,0 +1,61 @@
+# Problem-level additions from ProjectDXAI/math (arXiv:2612.29654 and arXiv:2612.29781). See CONTRIBUTING.md.
+contributor: poofeth
+problems:
+- id: division-free-cubic-quartic-resultants
+  title: Multiplication complexity of division-free cubic and quartic univariate resultants
+  subjects: [Algebra, Theoretical computer science, Formal verification]
+  category: Research
+  question: Can the monic cubic resultant Res(3,3) and monic quartic resultant Res(4,4) be evaluated over an arbitrary commutative ring using fewer non-scalar multiplications than classical Sylvester and direct Bezoutian determinant formulas?
+  caveat: Unrefereed arXiv preprint (arXiv:2612.29654) and accompanying repository (ProjectDXAI/math). The zero-import Lean 4.37.1 files lean_bundle/companions/Resultant.lean and lean_bundle/plucker_channels/PluckerQuarticAndDicksonChannels.lean verify the algebraic polynomial identities over arbitrary commutative rings with an empty axiom footprint, while general lower-bound optimality outside exhaustive F_2 wire-reuse search remains open and independent third-party review of the exposition is pending.
+  events:
+  - title: 12-multiplication Res(3,3) and 26-multiplication Res(4,4) circuits in zero-import Lean 4
+    year: '2026'
+    date: '2026-12-17'
+    models: [Gemini 4 Carbon, GPT-6.3 Astra, Claude Opus 5.5, Hermes 4, Qwen4]
+    source_group: dxrg-math-2026
+    summary: T.J. Barton (DX Research Group) reported division-free straight-line programs evaluating the monic cubic resultant Res(3,3) in 12 multiplications (and 9 AND gates over F_2) and the monic quartic resultant Res(4,4) in 26 multiplications (30 for Res(5,4)) via compound Plucker contraction over any commutative ring. According to the companion systems paper on Amnesic Orchestration (arXiv:2612.29781), multi-model AI agents proposed and searched algebraic circuit factorizations under human problem formulation, and the resulting polynomial identities were formalized in zero-import Lean 4.37.1 and checked across four independent Lean type checkers.
+    evidence_scope: formal proof
+    reported_evidence: [machine-checked, self-reported]
+    reviewed_on: '2026-12-23'
+    review_note: Read arXiv:2612.29654, arXiv:2612.29781, and ProjectDXAI/math commit acf3cc8. Replayed the standalone zero-import Lean 4.37.1 modules lean_bundle/companions/Resultant.lean and lean_bundle/plucker_channels/PluckerQuarticAndDicksonChannels.lean locally with bare lean v4.37.1 and Python certificate scripts.
+    links:
+    - label: arXiv preprint (arXiv:2612.29654)
+      url: https://arxiv.org/abs/2612.29654
+      type: Paper
+    - label: Lean 4 resultant formalization
+      url: https://github.com/ProjectDXAI/math/blob/main/lean_bundle/companions/Resultant.lean
+      type: Lean
+    - label: Amnesic Orchestration systems preprint (arXiv:2612.29781)
+      url: https://arxiv.org/abs/2612.29781
+      type: Context
+    - label: ProjectDXAI/math repository
+      url: https://github.com/ProjectDXAI/math
+      type: Code
+
+- id: all-density-modular-subset-sum-voronoi
+  title: Sub-meet-in-the-middle modular subset-sum across all densities
+  subjects: [Theoretical computer science, Combinatorics, Number theory, Formal verification]
+  category: Research
+  question: Can random modular subset-sum instances be solved uniformly in O(2^(c*n)) time with c < 0.50 across all positive densities rho in (0, infinity), closing the unit-density crossover around rho = 1?
+  caveat: Unrefereed arXiv preprint (arXiv:2612.29654). The standalone zero-import Lean 4.37.1 module lean_bundle/companions/Round71.lean checks the discrete cyclic-arc geometry and deterministic exponent inequalities with zero axioms, whereas average-case heuristic runtime across random modular subset-sum instances depends on the distributional assumptions stated in Section 3 of the preprint and awaits peer review.
+  events:
+  - title: Depth-3 cyclic-arc Voronoi schedule below 2^(0.3400 n) across all densities
+    year: '2026'
+    date: '2026-12-17'
+    models: [Gemini 4 Carbon, GPT-6.3 Astra, Claude Opus 5.5, Hermes 4, Qwen4]
+    source_group: dxrg-math-2026
+    summary: T.J. Barton (DX Research Group) introduced a depth-3 eight-arm cyclic-arc Voronoi representation schedule for modular subset-sum achieving heuristic time below 2^(0.3400 n) and space below 2^(0.2500 n) uniformly across all densities rho in (0, infinity). Multi-model agent runs orchestrated via Amnesic Orchestration explored representation schedules and formal proof obligations under human mathematical direction, producing zero-import Lean 4.37.1 proofs of the finite cyclic-arc covering bounds in lean_bundle/companions/Round71.lean.
+    evidence_scope: result
+    reported_evidence: [machine-checked, self-reported]
+    reviewed_on: '2026-12-23'
+    review_note: Read Section 3 of arXiv:2612.29654 and replayed lean_bundle/companions/Round71.lean and verifiers/verify_flagship_certificates.py locally from ProjectDXAI/math commit acf3cc8.
+    links:
+    - label: arXiv preprint (arXiv:2612.29654)
+      url: https://arxiv.org/abs/2612.29654
+      type: Paper
+    - label: Lean 4 cyclic-arc formalization
+      url: https://github.com/ProjectDXAI/math/blob/main/lean_bundle/companions/Round71.lean
+      type: Lean
+    - label: ProjectDXAI/math repository
+      url: https://github.com/ProjectDXAI/math
+      type: Code
