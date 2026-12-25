@@ -1,0 +1,105 @@
+contributor: alpalbayrak91-boop
+problems:
+- id: erdos-585-small-values
+  title: "Edge-disjoint cycles on the same vertex set: exact values for n = 11..14 (Erdős #585, OEIS A402994)"
+  subjects:
+  - Graph theory
+  - Combinatorics
+  category: Research
+  question: What is the maximum number of edges a(n) of an n-vertex graph containing no two edge-disjoint cycles on the same vertex set? (Erdős Problem #585 asks whether a(n) = o(n^(3/2)) or a(n) = O(n log n); the general problem remains open.)
+  caveat: Determines only finite values a(11) = 31, a(12) = 36, a(13) = 39, a(14) = 44 (a(1..10) were previously known; OEIS A402994 lists a(1..14), and later terms for n >= 15 were subsequently reported by other contributors outside this preprint) and explicit lower-bound constructions; does not improve asymptotic bounds or solve Erdős #585. The preprint is unrefereed and not formalized in a proof assistant; the witness-checking script verifies lower bounds only, while upper-bound certificates are separate.
+  events:
+  - title: "Exact values a(11..14) = 31, 36, 39, 44 and explicit lower-bound families (Erdős #585)"
+    year: '2026'
+    date: '2026-12-01'
+    models:
+    - Not specified
+    summary: Partial computational result (not a solution to the open asymptotic problem). Alp Albayrak initiated, directed, and supervised an AI-assisted workflow, made release decisions, and takes responsibility for the content; LLM-based agents contributed substantially to searching for constructions and arguments, writing and running solver and verification programs, and drafting the note (specific model names are not itemized in the preprint). Establishes a(11) = 31, a(12) = 36, a(13) = 39, a(14) = 44 (recorded in OEIS A402994), 48 <= a(15) <= 49, and explicit lower-bound families including a 4.5n - 11.5 construction for n = 3 mod 10, n >= 73 (v1.1, 2026-12-02). Lower-bound witnesses can be checked via papers/e585/scripts/verify_witnesses.py (commit 696bd16addadc0d85a51041446977dca02375fe0) with nauty-labelg (from nauty), SciPy HiGHS, and OR-Tools CP-SAT; no independent human referee has audited the preprint.
+    evidence_scope: result
+    reported_evidence:
+    - self-reported
+    reviewed_on: null
+    review_note: Source review pending. Submitted by alpalbayrak91-boop.
+    links:
+    - label: Preprint v1.1 (Zenodo)
+      url: https://doi.org/10.5281/zenodo.24736092
+      type: Paper
+    - label: Code and witness verifier (commit 696bd16a)
+      url: https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/696bd16addadc0d85a51041446977dca02375fe0/papers/e585
+      type: Code
+    - label: OEIS A402994
+      url: https://oeis.org/A402994
+      type: Context
+    - label: Erdős Problem #585
+      url: https://www.erdosproblems.com/585
+      type: Context
+
+- id: erdos-600-e-19-10
+  title: "Exact triangle-sharing threshold e(19, 10) = 129 (Erdős #600)"
+  subjects:
+  - Graph theory
+  - Combinatorics
+  category: Research
+  question: Let e(n, r) be the least m such that every n-vertex graph with at least m edges, each lying in at least one triangle, has an edge lying in at least r triangles. What is e(19, 10)? (Erdős Problem #600 asks whether e(n, r+1) - e(n, r) -> infinity for fixed r; the general problem remains open.)
+  caveat: Determines only the single finite value e(19, 10) = 129 (M(19, 10) = 128); the general problem in Erdős #600 remains open. The preprint is unrefereed. While the SAT UNSAT certificates (K41.drat.xz, K42.drat.xz) were checked with drat-trim and the 128-edge witness graph is directly checkable via tanik_dogrula.py, the hand reduction from the graph problem to the CNF encoding (Lemma 1 and symmetry breaking) is not formalized in a proof assistant.
+  events:
+  - title: "SAT-certified value e(19, 10) = 129 (Erdős #600)"
+    year: '2026'
+    date: '2026-12-02'
+    models:
+    - Not specified
+    summary: Partial finite result for a single parameter pair (not a solution to Erdős #600). Alp Albayrak initiated and directed an AI-assisted workflow, decided what to release, and takes responsibility for the content; AI systems contributed substantially to the search for constructions and arguments, writing and running programs, and drafting (specific model names are not itemized in the preprint). Establishes e(19, 10) = 129: the lower bound M(19, 10) >= 128 is witnessed by an explicit 19-vertex, 128-edge graph (tanik_G_19_128.g6, every edge in 6 to 9 triangles, verified by tanik_dogrula.py with networkx); the upper bound reduces via a hand-checked minimum-degree lemma (d_0 = 4) and symmetry breaking to a 37,459-variable, 82,501-clause CNF formula (K42.cnf) shown UNSAT by CaDiCaL with a DRAT proof verified by drat-trim (510,299 core lemmas) and reproduced from source on a second machine via kos.sh. Not formalized in a proof assistant and not peer reviewed.
+    evidence_scope: result
+    reported_evidence:
+    - self-reported
+    reviewed_on: null
+    review_note: Source review pending. Submitted by alpalbayrak91-boop.
+    links:
+    - label: Preprint and DRAT proof archive (Zenodo)
+      url: https://doi.org/10.5281/zenodo.24753308
+      type: Paper
+    - label: Related CP-SAT scripts (commit 696bd16a)
+      url: https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/tree/696bd16addadc0d85a51041446977dca02375fe0/e600
+      type: Code
+    - label: Erdős Problem #600
+      url: https://www.erdosproblems.com/600
+      type: Context
+
+- id: erdos-642-chen-erdos-staton-bound-lean
+  title: "Chen–Erdős–Staton O(n^(3/2)) bound for cycles with more vertices than chords, Lean 4 formalization (Erdős #642)"
+  subjects:
+  - Graph theory
+  - Combinatorics
+  - Formal verification
+  category: Research
+  question: Let f(n) be the maximum number of edges in an n-vertex graph in which every cycle has more vertices than chords. Does f(n) = O(n^(3/2)) hold? (This is a known 1996 upper bound of Chen, Erdős, and Staton. Erdős Problem #642 asked whether f(n) = O(n), which was open at the time of this November 26, 2026 formalization; it was subsequently disproved in December 2026 by Xiaolin Wang, arXiv:2612.28629, showing f(n) = Theta(n alpha(n) / log alpha(n)), so Erdős #642 is no longer open.)
+  caveat: Formalizes a known 1996 upper bound (Chen, Erdős, and Staton) rather than proving a new theorem or solving Erdős #642, and does not formalize the stronger O(n (log n)^8) bound of Draganić et al. (2024) or Xiaolin Wang's subsequent December 2026 disproof of f(n) = O(n) (arXiv:2612.28629, f(n) = Theta(n alpha(n) / log alpha(n))). The Lean 4 proof uses an independent longest-path rotation argument rather than translating the 1996 paper. No human mathematical line-by-line review has been performed, and the build has not been reproduced by this catalogue.
+  events:
+  - title: "Lean 4 formalization of f(n) <= 2(floor(sqrt n) + 1)n and f(n) = O(n^(3/2))"
+    year: '2026'
+    date: '2026-11-26'
+    models:
+    - Claude
+    summary: Formalization of a known 1996 upper bound (not a new theorem and does not solve Erdős #642). Alp Albayrak directed the project and maintains the repository; Claude (via Claude Code) chose the longest-path rotation proof strategy, wrote all Lean 4 source files, and iterated against the Lean compiler without human edits to the Lean code or line-by-line human mathematical review. At commit 2b1e1f7f3577de908b3890b1a688c0a963d2721e (Lean v4.37.0-rc1, pinned Mathlib in lake-manifest.json), Solution.lean proves Erdos642.maxEdges_le_two_mul_sqrt_succ_mul (f(n) <= 2(floor(sqrt n) + 1)n) and Erdos642.erdos_642.variants.upper_bound_n_pow_three_halves (copied verbatim from google-deepmind/formal-conjectures commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8) with zero sorry, no native_decide, and only standard axioms (propext, Classical.choice, Quot.sound), replayed with leanchecker and registered on Palomar at commit c7755c9f5e39655e55ef537b18c2c9899947357e (commit 2b1e1f7f adds only CITATION.cff without changing Lean sources; cited by Wolfram MathWorld).
+    evidence_scope: result
+    reported_evidence:
+    - machine-checked
+    - self-reported
+    reviewed_on: null
+    review_note: Source review pending. Submitted by alpalbayrak91-boop.
+    links:
+    - label: Lean 4 repository (commit 2b1e1f7f)
+      url: https://github.com/alpalbayrak91-boop/erdos642-ces/tree/2b1e1f7f3577de908b3890b1a688c0a963d2721e
+      type: Lean
+    - label: Palomar Registry (PALOMAR-2026-11-26-000062)
+      url: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000062&version=1
+      type: Formal proof
+    - label: Wolfram MathWorld (Cycle Chord)
+      url: https://mathworld.wolfram.com/CycleChord.html
+      type: Context
+    - label: Xiaolin Wang (2026, arXiv:2612.28629)
+      url: https://arxiv.org/abs/2612.28629
+      type: Context
+    - label: Erdős Problem #642
+      url: https://www.erdosproblems.com/642
+      type: Context
