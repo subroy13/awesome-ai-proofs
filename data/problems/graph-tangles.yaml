@@ -1,0 +1,54 @@
+contributor: LikC1606
+problems:
+  - id: graph-tangle-vertex-set-decider
+    title: Can a vertex set decide every orientation of a given graph tangle? (LPBench P066)
+    subjects: [Graph theory]
+    category: Research
+    question: >-
+      In a finite simple graph, a tangle of order k chooses one orientation (A, B)
+      of each separation of order below k. No three chosen small sides A, with
+      repetitions allowed, induce subgraphs whose union covers the graph.
+      Must there be a single vertex set X with |X ∩ B| > |X ∩ A| for every
+      (A, B) in the tangle?
+    caveat: >-
+      The local checks cover the full theorem P066_disprove in
+      proof-kits/p066/Submission/P066_DISPROVE.lean at TheoremOS revision
+      b98fcaa0a6443cb14f39e2231000e44550f72a5b. The reported axioms are propext,
+      Classical.choice and Quot.sound. Independent review of correspondence
+      with the original question is pending.
+    events:
+      - title: Lean counterexample to the vertex-set decider conjecture
+        year: '2026'
+        date: '2026-12-31'
+        models: [GPT-6.3 Astra]
+        summary: >-
+          TheoremOS reports that GPT-6.3 Astra generated a Lean proof on 18 December
+          2026. The construction defeats each candidate X by finding a separation
+          where the chosen side ties or loses. A counting argument groups six tests
+          so that auxiliary vertices cannot give a positive total advantage.
+          The team restored the benchmark import and ran QEDRank locally with Lean
+          4.34.1. Both the proof check and the comparator against LPBench revision
+          936e0c03280192c57d6ece614363eb6987470efb passed according to the published record.
+        evidence_scope: counterexample
+        reported_evidence: [machine-checked, self-reported]
+        reviewed_on: null
+        review_note: Catalogue review pending. The contributor has not independently rebuilt the proof or audited the statement for this entry.
+        links:
+          - label: Original question by Diestel, Hundertmark and Lemanczyk (Section 7)
+            url: https://arxiv.org/abs/1110.6207
+            type: Paper
+          - label: Public report
+            url: https://github.com/HuggingMath/theorem-os-harness/discussions/178
+            type: Context
+          - label: LPBench statement
+            url: https://github.com/lp-bench/lp-bench/blob/936e0c03280192c57d6ece614363eb6987470efb/ProofBench/PROBLEMS/P066/P066_DISPROVE.lean
+            type: Lean
+          - label: Lean proof
+            url: https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/Submission/P066_DISPROVE.lean#L15
+            type: Lean
+          - label: Local QEDRank record
+            url: https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-verification.json
+            type: Context
+          - label: Three-page guide to the construction
+            url: https://theoremos.huggingmath.com/proof-kits/p066/P066-note.pdf
+            type: Context
